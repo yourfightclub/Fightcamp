@@ -8,3 +8,7 @@ Persönliche Box-Trainer-App (Web-App/PWA) für zu Hause: 12 Anfänger-Lektionen
 - `src/app.jsx` – Quellcode der App
 
 Alle persönlichen Daten werden nur lokal auf dem Gerät gespeichert, nicht in diesem Repository.
+
+## BoxBeat (zweite App)
+
+`boxbeat/` – Boxen, Kickboxen und Fitboxing im Takt der Musik mit animiertem Trainer. Eigene Web-App unter `/boxbeat/`, Quellcode in `src/boxbeat.jsx`.
