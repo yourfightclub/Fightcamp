@@ -11,4 +11,4 @@ Alle persönlichen Daten werden nur lokal auf dem Gerät gespeichert, nicht in d
 
 ## BoxBeat (zweite App)
 
-`boxbeat/` – Boxen, Kickboxen und Fitboxing im Takt der Musik mit animiertem Trainer. Eigene Web-App unter `/boxbeat/`, Quellcode in `src/boxbeat.jsx`.
+`boxbeat/` – BoxBeat 3D: Boxen und Kickboxen im Takt am 3D-Boxsack (Strand oder Fitnessstudio), wechselbare Kameras, Combos im 8er-Raster, 3D-Schlagbibliothek. Eigene Web-App unter `/boxbeat/`, Quellcode in `src/boxbeat3d/`. 3D-Grafik: three.js (MIT-Lizenz), direkt in die Seite eingebaut.
